@@ -45,7 +45,7 @@ and strong. Facing right:
 | Throw | forward or back + y or z, close to the enemy |
 | Ball of energy | down, down-forward, forward + a punch: the stronger, the faster the ball |
 | Counter | down, down-back, back + a kick, before a blow lands: turns it back |
-| Drone | down, down-back, back + a punch: a drone comes and shoots once, twice or three times, the stronger the punch the more; a blow brings it down |
+| Drone | down, down-back, back + a punch: a drone comes and shoots once, twice or three times, the stronger the punch the more, and the shots left are written on the screen; a blow brings it down |
 | Shield | down, down-forward, forward + a kick: a dome takes one blow, then bursts and throws the enemy back; a throw goes through it |
 | Diving kick | down, down-forward, forward + a kick in the air: the stronger, the faster; Kakou bounces off the enemy |
 | Super | twice down, down-forward, forward + a punch, with a full level of power |
