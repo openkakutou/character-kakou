@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-29
+### Added
+- Points of its own, for the games that count them: a taunt played to its end gives 100, each shot of the drone 150, a blow turned back 300, the super's last blow 1000 and 100 to the one who takes it. The one who is thrown gets 50.
+
 ## [0.7.0] - 2026-12-29
 ### Added
 - The shield hums as long as it lasts, and the counter while it waits, its sound turning around Kakou.
