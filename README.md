@@ -76,7 +76,7 @@ goes on with nothing.
 | `source/drone.json` | the pictures of the drone: how it leans and moves in each |
 | `source/numbers.json` | the number of each picture on the review sheets, which never changes |
 | `doc/` | the numbered sheets and the animated pictures, made again with every version |
-| `kakou/kakou.sff`, `.air`, `.snd`, `kakou-3d.air`, `kakou.glb` | made from `source/` by `character-maker`, a tool of the project that is not public yet, never by hand (last made with v0.6.0) |
+| `kakou/kakou.sff`, `.air`, `.snd`, `kakou-3d.air`, `kakou.glb` | made from `source/` by `character-maker`, a tool of the project that is not public yet, never by hand (last made with v0.7.0) |
 
 The `.sff`, the `.air` and the `.snd` are kept here so that every version can be played: the detailed 3D model
 the pictures are drawn from and the model of the drone are not in the repository, `kakou.glb` is the light one of the 3D

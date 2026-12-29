@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-29
+### Added
+- The shield hums as long as it lasts, and the counter while it waits, its sound turning around Kakou.
+### Changed
+- The ball sounds higher when it is faster, and the drone's engine races as it leaves.
+- The taunt beeps on one side, then on the other.
+- The burst of the shield is heard to its end, even when a ball follows it.
+
 ## [0.6.1] - 2026-12-29
 ### Added
 - A licence, CC BY 4.0: anyone may play, share and change Kakou by crediting it.
