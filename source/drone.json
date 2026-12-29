@@ -1,0 +1,16 @@
+{"length": 1.05, "at": 2.25, "turn": 90, "pictures": [
+  {"name": "drone hover@0", "lean": 3.0, "move": [0, 0.0]},
+  {"name": "drone hover@1", "lean": 1.5, "move": [0, 0.043]},
+  {"name": "drone hover@2", "lean": -1.5, "move": [0, 0.043]},
+  {"name": "drone hover@3", "lean": -3.0, "move": [0, 0.0]},
+  {"name": "drone hover@4", "lean": -1.5, "move": [0, -0.043]},
+  {"name": "drone hover@5", "lean": 1.5, "move": [0, -0.043]},
+  {"name": "drone fly@0", "lean": 14},
+  {"name": "drone fly@1", "lean": 17, "move": [0, 0.02]},
+  {"name": "drone shoot@0", "lean": 18, "move": [-0.09, 0.04]},
+  {"name": "drone shoot@1", "lean": 13, "move": [-0.05, 0.02]},
+  {"name": "drone fall@0", "lean": 30, "move": [0, 0]},
+  {"name": "drone fall@1", "lean": 80, "move": [0, 0]},
+  {"name": "drone fall@2", "lean": 130, "move": [0, 0]},
+  {"name": "drone fall@3", "lean": 180, "move": [0, 0]}
+]}

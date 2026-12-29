@@ -1,0 +1,3141 @@
+{
+ "body": {
+  "hips": [
+   0.0025,
+   0.0206,
+   1.0093
+  ],
+  "ankle": 0.1783,
+  "leg": 0.8916,
+  "back": 0.4681,
+  "arm": 0.5586,
+  "foot": 0.1733
+ },
+ "base": [
+  "Punch_Enter_Rig",
+  20
+ ],
+ "poses": {
+  "stance": {
+   "hips": [
+    0.0,
+    0.97
+   ],
+   "lean": 6,
+   "handL": [
+    0.36,
+    0.09,
+    1.36
+   ],
+   "handR": [
+    0.2,
+    -0.16,
+    1.28
+   ],
+   "footL": [
+    0.24,
+    0.16,
+    0.156,
+    0
+   ],
+   "footR": [
+    -0.3,
+    -0.17,
+    0.21,
+    24
+   ]
+  },
+  "stance-low": {
+   "from": "stance",
+   "hips": [
+    0.0,
+    0.94
+   ],
+   "lean": 9,
+   "handL": [
+    0.36,
+    0.09,
+    1.32
+   ],
+   "handR": [
+    0.2,
+    -0.16,
+    1.24
+   ]
+  },
+  "turned": {
+   "from": "stance",
+   "hipsYaw": 46,
+   "handsOnBody": 1,
+   "footL": [
+    0.12,
+    0.2,
+    0.156,
+    0
+   ],
+   "footR": [
+    -0.14,
+    -0.2,
+    0.156,
+    0
+   ],
+   "ankleL": [
+    0,
+    100
+   ]
+  },
+  "crouch": {
+   "from": "stance",
+   "hips": [
+    -0.1,
+    0.51
+   ],
+   "lean": 24,
+   "hipsPitch": 8,
+   "handL": [
+    0.36,
+    0.09,
+    0.98
+   ],
+   "handR": [
+    0.2,
+    -0.16,
+    0.92
+   ],
+   "footR": [
+    -0.36,
+    -0.2,
+    0.239,
+    74
+   ]
+  },
+  "crouch-half": {
+   "from": "stance",
+   "hips": [
+    -0.06,
+    0.73
+   ],
+   "lean": 18,
+   "hipsPitch": 4,
+   "handL": [
+    0.36,
+    0.09,
+    1.16
+   ],
+   "handR": [
+    0.2,
+    -0.16,
+    1.08
+   ],
+   "footR": [
+    -0.33,
+    -0.18,
+    0.243,
+    56
+   ]
+  },
+  "guard": {
+   "from": "stance",
+   "hips": [
+    -0.06,
+    0.95
+   ],
+   "lean": 4,
+   "handL": [
+    0.27,
+    0.0,
+    1.56
+   ],
+   "handR": [
+    0.26,
+    -0.13,
+    1.44
+   ],
+   "elbowL": [
+    0.6,
+    0.15,
+    -1
+   ],
+   "elbowR": [
+    0.5,
+    -0.2,
+    -1
+   ],
+   "headPitch": 14
+  },
+  "guard-hit": {
+   "from": "guard",
+   "hips": [
+    -0.14,
+    0.93
+   ],
+   "lean": -4,
+   "handL": [
+    0.17,
+    0.0,
+    1.55
+   ],
+   "handR": [
+    0.16,
+    -0.13,
+    1.43
+   ]
+  },
+  "guard-low": {
+   "from": "crouch",
+   "hips": [
+    -0.12,
+    0.5
+   ],
+   "lean": 16,
+   "handL": [
+    0.28,
+    0.0,
+    1.1
+   ],
+   "handR": [
+    0.27,
+    -0.13,
+    0.92
+   ],
+   "elbowL": [
+    0.6,
+    0.15,
+    -1
+   ],
+   "elbowR": [
+    0.5,
+    -0.2,
+    -1
+   ],
+   "headPitch": 14
+  },
+  "guard-low-hit": {
+   "from": "guard-low",
+   "hips": [
+    -0.19,
+    0.5
+   ],
+   "lean": 6,
+   "handL": [
+    0.18,
+    0.0,
+    1.1
+   ],
+   "handR": [
+    0.17,
+    -0.13,
+    0.92
+   ]
+  },
+  "guard-air": {
+   "from": "guard",
+   "hips": [
+    0,
+    1.0
+   ],
+   "footL": [
+    0.2,
+    0.12,
+    0.45,
+    25
+   ],
+   "footR": [
+    -0.12,
+    -0.14,
+    0.32,
+    40
+   ],
+   "ankleL": [
+    1,
+    50
+   ],
+   "ankleR": [
+    1,
+    40
+   ]
+  },
+  "jab": {
+   "from": "stance",
+   "hips": [
+    0.05,
+    0.96
+   ],
+   "lean": 8,
+   "twist": -28,
+   "handL": [
+    0.8,
+    0.02,
+    1.43
+   ],
+   "handR": [
+    0.14,
+    -0.2,
+    1.34
+   ],
+   "elbowL": [
+    0,
+    0.6,
+    -0.8
+   ]
+  },
+  "cross-back": {
+   "from": "stance",
+   "hips": [
+    -0.05,
+    0.95
+   ],
+   "twist": -24,
+   "hipsYaw": -8,
+   "handR": [
+    -0.02,
+    -0.26,
+    1.24
+   ]
+  },
+  "cross": {
+   "from": "stance",
+   "hips": [
+    0.12,
+    0.93
+   ],
+   "lean": 14,
+   "hipsYaw": 24,
+   "twist": 38,
+   "handL": [
+    0.22,
+    0.2,
+    1.34
+   ],
+   "handR": [
+    0.92,
+    -0.02,
+    1.4
+   ],
+   "elbowR": [
+    0,
+    -0.7,
+    -0.6
+   ],
+   "footR": [
+    -0.28,
+    -0.14,
+    0.23,
+    38
+   ]
+  },
+  "kick-low-up": {
+   "from": "stance",
+   "hips": [
+    0.02,
+    0.96
+   ],
+   "lean": -4,
+   "footL": [
+    0.28,
+    0.1,
+    0.55,
+    20
+   ],
+   "handL": [
+    0.26,
+    0.14,
+    1.32
+   ],
+   "ankleL": [
+    1,
+    55
+   ]
+  },
+  "kick-low": {
+   "from": "stance",
+   "hips": [
+    0.02,
+    0.95
+   ],
+   "lean": -12,
+   "hipsPitch": -6,
+   "footL": [
+    0.9,
+    0.05,
+    0.56,
+    0
+   ],
+   "handL": [
+    0.2,
+    0.2,
+    1.3
+   ],
+   "handR": [
+    0.06,
+    -0.24,
+    1.3
+   ],
+   "ankleL": [
+    1,
+    100
+   ]
+  },
+  "kick-high-up": {
+   "from": "stance",
+   "hips": [
+    0.04,
+    0.98
+   ],
+   "lean": -6,
+   "hipsYaw": 30,
+   "footR": [
+    0.26,
+    -0.18,
+    0.72,
+    40
+   ],
+   "kneeR": [
+    1,
+    -0.3,
+    0.5
+   ],
+   "handL": [
+    0.14,
+    0.26,
+    1.3
+   ],
+   "handR": [
+    0.18,
+    -0.22,
+    1.34
+   ],
+   "ankleR": [
+    1,
+    70
+   ]
+  },
+  "kick-high": {
+   "from": "stance",
+   "hips": [
+    0.04,
+    0.98
+   ],
+   "lean": -30,
+   "hipsPitch": -16,
+   "hipsYaw": 52,
+   "twist": -20,
+   "headPitch": -4,
+   "footR": [
+    0.86,
+    -0.02,
+    1.4,
+    0
+   ],
+   "kneeR": [
+    0.4,
+    -1,
+    0.6
+   ],
+   "footL": [
+    0.1,
+    0.05,
+    0.16,
+    0
+   ],
+   "handL": [
+    0.1,
+    0.42,
+    1.36
+   ],
+   "handR": [
+    -0.1,
+    -0.42,
+    1.1
+   ],
+   "ankleR": [
+    1,
+    96
+   ],
+   "ankleL": [
+    0,
+    100
+   ]
+  },
+  "low-jab": {
+   "from": "crouch",
+   "lean": 28,
+   "twist": -26,
+   "handL": [
+    0.72,
+    0.02,
+    0.98
+   ],
+   "elbowL": [
+    0,
+    0.6,
+    -0.8
+   ]
+  },
+  "upper-low": {
+   "from": "crouch",
+   "hips": [
+    -0.02,
+    0.56
+   ],
+   "lean": 30,
+   "twist": -24,
+   "handR": [
+    0.06,
+    -0.24,
+    0.6
+   ]
+  },
+  "upper": {
+   "from": "stance",
+   "hips": [
+    0.12,
+    0.96
+   ],
+   "lean": -10,
+   "hipsYaw": 20,
+   "twist": 30,
+   "handR": [
+    0.42,
+    -0.06,
+    1.86
+   ],
+   "elbowR": [
+    0.9,
+    -0.3,
+    -0.6
+   ],
+   "handL": [
+    0.12,
+    0.24,
+    1.2
+   ],
+   "headPitch": -14,
+   "footR": [
+    -0.22,
+    -0.15,
+    0.236,
+    44
+   ]
+  },
+  "low-kick": {
+   "from": "crouch",
+   "hips": [
+    -0.14,
+    0.5
+   ],
+   "lean": 6,
+   "footL": [
+    0.76,
+    0.08,
+    0.16,
+    0
+   ],
+   "handL": [
+    0.2,
+    0.14,
+    0.96
+   ],
+   "ankleL": [
+    1,
+    95
+   ]
+  },
+  "sweep-back": {
+   "from": "crouch",
+   "hips": [
+    -0.04,
+    0.48
+   ],
+   "lean": 20,
+   "hipsYaw": -24,
+   "footR": [
+    -0.38,
+    -0.2,
+    0.244,
+    82
+   ],
+   "footYawR": -20,
+   "handL": [
+    0.4,
+    0.12,
+    1.0
+   ]
+  },
+  "sweep": {
+   "from": "crouch",
+   "hips": [
+    -0.1,
+    0.4
+   ],
+   "lean": 2,
+   "hipsYaw": 34,
+   "footR": [
+    0.84,
+    -0.1,
+    0.15,
+    0
+   ],
+   "kneeR": [
+    0.5,
+    -0.8,
+    0.6
+   ],
+   "footL": [
+    0.02,
+    0.1,
+    0.181,
+    10
+   ],
+   "handL": [
+    0.0,
+    0.4,
+    0.74
+   ],
+   "handR": [
+    0.2,
+    -0.3,
+    0.86
+   ],
+   "ankleR": [
+    1,
+    55
+   ]
+  },
+  "air": {
+   "from": "stance",
+   "hips": [
+    0,
+    1.0
+   ],
+   "lean": 12,
+   "footL": [
+    0.24,
+    0.12,
+    0.42,
+    30
+   ],
+   "footR": [
+    -0.14,
+    -0.14,
+    0.26,
+    45
+   ],
+   "handL": [
+    0.36,
+    0.14,
+    1.34
+   ],
+   "handR": [
+    0.16,
+    -0.22,
+    1.26
+   ],
+   "ankleL": [
+    1,
+    50
+   ],
+   "ankleR": [
+    1,
+    40
+   ]
+  },
+  "air-up": {
+   "from": "air",
+   "lean": 4,
+   "footL": [
+    0.16,
+    0.12,
+    0.26,
+    45
+   ],
+   "footR": [
+    -0.12,
+    -0.14,
+    0.14,
+    55
+   ]
+  },
+  "air-tuck": {
+   "from": "air",
+   "lean": 26,
+   "hipsPitch": 8,
+   "footL": [
+    0.24,
+    0.12,
+    0.6,
+    30
+   ],
+   "footR": [
+    0.02,
+    -0.14,
+    0.5,
+    45
+   ]
+  },
+  "air-punch": {
+   "from": "air-tuck",
+   "lean": 14,
+   "twist": -24,
+   "handL": [
+    0.78,
+    0.04,
+    1.36
+   ],
+   "elbowL": [
+    0,
+    0.6,
+    -0.6
+   ]
+  },
+  "air-cross": {
+   "from": "air-tuck",
+   "lean": 24,
+   "twist": 34,
+   "hipsYaw": 12,
+   "handR": [
+    0.82,
+    -0.04,
+    1.2
+   ],
+   "elbowR": [
+    0,
+    -0.7,
+    -0.4
+   ],
+   "handL": [
+    0.16,
+    0.24,
+    1.2
+   ]
+  },
+  "air-knee": {
+   "from": "air",
+   "lean": -4,
+   "footL": [
+    0.36,
+    0.1,
+    0.72,
+    45
+   ],
+   "footR": [
+    -0.26,
+    -0.12,
+    0.24,
+    50
+   ],
+   "ankleL": [
+    1,
+    45
+   ],
+   "ankleR": [
+    1,
+    35
+   ],
+   "hipsPitch": -10,
+   "handL": [
+    0.3,
+    0.2,
+    1.42
+   ],
+   "handR": [
+    0.1,
+    -0.26,
+    1.3
+   ]
+  },
+  "air-kick": {
+   "from": "air",
+   "lean": -8,
+   "hipsPitch": -14,
+   "footL": [
+    1.1,
+    0.06,
+    0.62,
+    0
+   ],
+   "footR": [
+    0.06,
+    -0.12,
+    0.6,
+    50
+   ],
+   "handL": [
+    0.16,
+    0.24,
+    1.2
+   ],
+   "ankleL": [
+    1,
+    80
+   ],
+   "ankleR": [
+    1,
+    45
+   ]
+  },
+  "hit-high": {
+   "from": "stance",
+   "hips": [
+    -0.1,
+    0.95
+   ],
+   "lean": -16,
+   "headPitch": -30,
+   "handL": [
+    0.12,
+    0.4,
+    1.16
+   ],
+   "handR": [
+    -0.32,
+    -0.38,
+    1.1
+   ],
+   "openL": 0.7,
+   "openR": 0.7,
+   "elbowL": [
+    0.4,
+    0.9,
+    -0.3
+   ],
+   "elbowR": [
+    -0.6,
+    -0.8,
+    -0.2
+   ]
+  },
+  "hit-high-hard": {
+   "from": "hit-high",
+   "hips": [
+    -0.18,
+    0.92
+   ],
+   "lean": -30,
+   "hipsPitch": -8,
+   "headPitch": -46,
+   "twist": 18,
+   "handL": [
+    0.0,
+    0.52,
+    1.22
+   ],
+   "handR": [
+    -0.62,
+    -0.44,
+    1.08
+   ],
+   "footL": [
+    0.2,
+    0.16,
+    0.2,
+    -18
+   ],
+   "elbowL": [
+    0.4,
+    0.9,
+    -0.2
+   ],
+   "elbowR": [
+    -0.7,
+    -0.7,
+    -0.1
+   ]
+  },
+  "hit-low": {
+   "from": "stance",
+   "hips": [
+    -0.16,
+    0.92
+   ],
+   "lean": 38,
+   "headPitch": 40,
+   "handL": [
+    0.22,
+    0.05,
+    1.06
+   ],
+   "handR": [
+    0.18,
+    -0.12,
+    1.0
+   ]
+  },
+  "hit-low-hard": {
+   "from": "hit-low",
+   "hips": [
+    -0.26,
+    0.86
+   ],
+   "lean": 58,
+   "headPitch": 54,
+   "handL": [
+    0.16,
+    0.04,
+    0.94
+   ],
+   "handR": [
+    0.14,
+    -0.1,
+    0.86
+   ]
+  },
+  "hit-crouch": {
+   "from": "crouch",
+   "hips": [
+    -0.18,
+    0.5
+   ],
+   "lean": -6,
+   "headPitch": -34,
+   "handL": [
+    0.08,
+    0.4,
+    0.76
+   ],
+   "handR": [
+    -0.36,
+    -0.4,
+    0.72
+   ],
+   "elbowL": [
+    0.3,
+    0.9,
+    -0.2
+   ],
+   "elbowR": [
+    -0.6,
+    -0.8,
+    -0.1
+   ]
+  },
+  "hit-crouch-hard": {
+   "from": "hit-crouch",
+   "hips": [
+    -0.24,
+    0.5
+   ],
+   "lean": -18,
+   "headPitch": -40,
+   "handL": [
+    0.0,
+    0.5,
+    0.8
+   ],
+   "handR": [
+    -0.56,
+    -0.42,
+    0.74
+   ]
+  },
+  "fly": {
+   "from": "stance",
+   "hips": [
+    0,
+    1.0
+   ],
+   "hipsPitch": -40,
+   "lean": -4,
+   "headPitch": 10,
+   "handL": [
+    0.34,
+    0.44,
+    1.42
+   ],
+   "handR": [
+    0.12,
+    -0.5,
+    1.36
+   ],
+   "footL": [
+    0.6,
+    0.14,
+    0.6,
+    -20
+   ],
+   "footR": [
+    0.44,
+    -0.16,
+    0.42,
+    -10
+   ],
+   "elbowL": [
+    -0.4,
+    0.8,
+    0.3
+   ],
+   "elbowR": [
+    -0.4,
+    -0.8,
+    0.3
+   ],
+   "openL": 1,
+   "openR": 1,
+   "ankleL": [
+    1,
+    55
+   ],
+   "ankleR": [
+    1,
+    50
+   ],
+   "kneeL": [
+    1,
+    0.2,
+    0.6
+   ],
+   "kneeR": [
+    1,
+    -0.4,
+    0.6
+   ]
+  },
+  "fly-flat": {
+   "from": "fly",
+   "hipsPitch": -80,
+   "lean": -10,
+   "handL": [
+    -0.45,
+    0.42,
+    1.3
+   ],
+   "handR": [
+    -0.4,
+    -0.46,
+    1.24
+   ],
+   "footL": [
+    0.74,
+    0.14,
+    1.1,
+    -60
+   ],
+   "footR": [
+    0.72,
+    -0.16,
+    0.92,
+    -50
+   ],
+   "kneeL": [
+    0.6,
+    0.2,
+    1
+   ],
+   "kneeR": [
+    0.6,
+    -0.3,
+    1
+   ]
+  },
+  "fly-down": {
+   "from": "fly-flat",
+   "hipsPitch": -108,
+   "lean": -16,
+   "handL": [
+    -0.6,
+    0.42,
+    0.86
+   ],
+   "handR": [
+    -0.55,
+    -0.46,
+    0.8
+   ],
+   "footL": [
+    0.62,
+    0.14,
+    1.4,
+    -90
+   ],
+   "footR": [
+    0.68,
+    -0.16,
+    1.2,
+    -75
+   ],
+   "kneeL": [
+    0.6,
+    0.2,
+    1
+   ],
+   "kneeR": [
+    0.6,
+    -0.3,
+    1
+   ]
+  },
+  "lying": {
+   "from": "fly-flat",
+   "hips": [
+    0,
+    0.12
+   ],
+   "hipsPitch": -89,
+   "lean": -7,
+   "headPitch": -36,
+   "handL": [
+    -0.72,
+    0.45,
+    0.08
+   ],
+   "handR": [
+    0.05,
+    -0.46,
+    0.08
+   ],
+   "footL": [
+    0.93,
+    0.17,
+    0.1,
+    0
+   ],
+   "footR": [
+    0.95,
+    -0.15,
+    0.11,
+    0
+   ],
+   "kneeL": [
+    0,
+    0.4,
+    1
+   ],
+   "kneeR": [
+    0,
+    -0.3,
+    1
+   ],
+   "elbowL": [
+    0,
+    1,
+    0.1
+   ],
+   "elbowR": [
+    -0.6,
+    -0.8,
+    0.1
+   ]
+  },
+  "lying-bounce": {
+   "from": "lying",
+   "hips": [
+    0,
+    0.3
+   ],
+   "hipsPitch": -80,
+   "footL": [
+    0.86,
+    0.14,
+    0.52,
+    0
+   ],
+   "footR": [
+    0.88,
+    -0.17,
+    0.42,
+    0
+   ],
+   "handL": [
+    -0.4,
+    0.5,
+    0.36
+   ],
+   "handR": [
+    -0.34,
+    -0.52,
+    0.34
+   ]
+  },
+  "rise-sit": {
+   "from": "crouch",
+   "hips": [
+    -0.16,
+    0.2
+   ],
+   "hipsPitch": -30,
+   "lean": 30,
+   "headPitch": 20,
+   "handL": [
+    -0.36,
+    0.34,
+    0.12
+   ],
+   "handR": [
+    -0.34,
+    -0.34,
+    0.12
+   ],
+   "footL": [
+    0.56,
+    0.14,
+    0.156,
+    0
+   ],
+   "footR": [
+    0.42,
+    -0.18,
+    0.156,
+    0
+   ],
+   "elbowL": [
+    -1,
+    0.4,
+    0.2
+   ],
+   "elbowR": [
+    -1,
+    -0.4,
+    0.2
+   ],
+   "kneeL": [
+    0.3,
+    0.1,
+    1
+   ],
+   "kneeR": [
+    0.3,
+    -0.1,
+    1
+   ]
+  },
+  "trip": {
+   "from": "stance",
+   "hips": [
+    0.02,
+    0.86
+   ],
+   "hipsPitch": 50,
+   "lean": 10,
+   "headPitch": -20,
+   "handL": [
+    0.8,
+    0.2,
+    0.86
+   ],
+   "handR": [
+    0.7,
+    -0.26,
+    0.76
+   ],
+   "footL": [
+    -0.5,
+    0.14,
+    0.6,
+    60
+   ],
+   "footR": [
+    -0.6,
+    -0.16,
+    0.42,
+    70
+   ],
+   "ankleL": [
+    1,
+    40
+   ],
+   "ankleR": [
+    1,
+    40
+   ]
+  },
+  "dizzy-a": {
+   "from": "stance",
+   "hips": [
+    -0.1,
+    0.9
+   ],
+   "lean": 36,
+   "side": 14,
+   "headPitch": 44,
+   "handL": [
+    0.3,
+    0.2,
+    0.8
+   ],
+   "handR": [
+    0.16,
+    -0.26,
+    0.78
+   ]
+  },
+  "dizzy-b": {
+   "from": "dizzy-a",
+   "hips": [
+    0.06,
+    0.93
+   ],
+   "lean": -10,
+   "side": -14,
+   "headPitch": -22,
+   "handL": [
+    0.12,
+    0.3,
+    0.86
+   ],
+   "handR": [
+    -0.12,
+    -0.32,
+    0.84
+   ]
+  },
+  "win": {
+   "from": "stance",
+   "hips": [
+    0,
+    1.0
+   ],
+   "lean": -20,
+   "headPitch": -14,
+   "handR": [
+    0.12,
+    -0.3,
+    1.02
+   ],
+   "handL": [
+    0.1,
+    0.26,
+    2.02
+   ],
+   "footL": [
+    0.14,
+    0.15,
+    0.156,
+    0
+   ],
+   "footR": [
+    -0.16,
+    -0.16,
+    0.156,
+    0
+   ],
+   "elbowL": [
+    0.4,
+    0.8,
+    -0.2
+   ],
+   "elbowR": [
+    -1,
+    -0.3,
+    0
+   ],
+   "twist": -10
+  },
+  "salute": {
+   "from": "stance",
+   "hips": [
+    0,
+    1.0
+   ],
+   "lean": -10,
+   "handL": [
+    0.3,
+    0.02,
+    1.3
+   ],
+   "handR": [
+    0.27,
+    -0.05,
+    1.3
+   ],
+   "openL": 1,
+   "footL": [
+    0.1,
+    0.12,
+    0.156,
+    0
+   ],
+   "footR": [
+    -0.1,
+    -0.13,
+    0.156,
+    0
+   ],
+   "headPitch": 0
+  },
+  "bow": {
+   "from": "salute",
+   "hips": [
+    -0.05,
+    0.99
+   ],
+   "lean": 34,
+   "headPitch": 30,
+   "handL": [
+    0.42,
+    0.02,
+    1.16
+   ],
+   "handR": [
+    0.39,
+    -0.05,
+    1.16
+   ]
+  },
+  "come-on": {
+   "from": "stance",
+   "handL": [
+    0.56,
+    0.08,
+    1.3
+   ],
+   "openL": 1
+  },
+  "come-on-pull": {
+   "from": "come-on",
+   "handL": [
+    0.4,
+    0.08,
+    1.42
+   ],
+   "headPitch": -6
+  },
+  "rise-squat": {
+   "from": "crouch",
+   "hips": [
+    -0.08,
+    0.6
+   ],
+   "hipsPitch": 6,
+   "lean": 34,
+   "handL": [
+    0.4,
+    0.2,
+    0.84
+   ],
+   "handR": [
+    0.12,
+    -0.28,
+    0.8
+   ],
+   "footL": [
+    0.3,
+    0.15,
+    0.156,
+    0
+   ],
+   "footR": [
+    0.06,
+    -0.18,
+    0.156,
+    0
+   ],
+   "headPitch": 6
+  },
+  "sweep-mid": {
+   "from": "sweep-back",
+   "hips": [
+    -0.08,
+    0.44
+   ],
+   "hipsYaw": 16,
+   "footR": [
+    0.56,
+    -0.5,
+    0.16,
+    0
+   ],
+   "ankleR": [
+    1,
+    70
+   ],
+   "kneeR": [
+    0.6,
+    -1,
+    0.5
+   ],
+   "handL": [
+    0.2,
+    0.24,
+    0.9
+   ]
+  },
+  "sweep-out": {
+   "from": "sweep-back",
+   "hips": [
+    -0.06,
+    0.46
+   ],
+   "hipsYaw": -14,
+   "footR": [
+    -0.62,
+    -0.38,
+    0.17,
+    0
+   ],
+   "ankleR": [
+    1,
+    45
+   ],
+   "kneeR": [
+    0.3,
+    -1,
+    0.6
+   ]
+  },
+  "rise-half": {
+   "from": "stance",
+   "hips": [
+    -0.06,
+    0.79
+   ],
+   "lean": 22,
+   "footL": [
+    0.26,
+    0.16,
+    0.156,
+    0
+   ],
+   "footR": [
+    -0.06,
+    -0.17,
+    0.156,
+    0
+   ],
+   "handL": [
+    0.38,
+    0.12,
+    1.12
+   ],
+   "handR": [
+    0.18,
+    -0.2,
+    1.06
+   ]
+  },
+  "rise-up": {
+   "from": "stance",
+   "hips": [
+    -0.03,
+    0.94
+   ],
+   "lean": 8,
+   "footL": [
+    0.24,
+    0.16,
+    0.156,
+    0
+   ],
+   "footR": [
+    -0.2,
+    -0.17,
+    0.156,
+    0
+   ]
+  },
+  "throw-grab": {
+   "from": "stance",
+   "hips": [
+    0.1,
+    0.93
+   ],
+   "lean": 14,
+   "handL": [
+    0.62,
+    0.14,
+    1.36
+   ],
+   "handR": [
+    0.6,
+    -0.14,
+    1.3
+   ],
+   "openL": 1,
+   "openR": 1
+  },
+  "throw-load": {
+   "from": "stance",
+   "hips": [
+    0.02,
+    0.78
+   ],
+   "lean": 22,
+   "handL": [
+    0.4,
+    0.2,
+    1.12
+   ],
+   "handR": [
+    0.38,
+    -0.2,
+    1.06
+   ],
+   "footR": [
+    -0.3,
+    -0.17,
+    0.228,
+    36
+   ]
+  },
+  "throw-lift": {
+   "from": "stance",
+   "hips": [
+    0.0,
+    0.96
+   ],
+   "lean": -10,
+   "headPitch": -14,
+   "handL": [
+    0.1,
+    0.22,
+    2.02
+   ],
+   "handR": [
+    0.02,
+    -0.22,
+    2.02
+   ],
+   "elbowL": [
+    0.3,
+    0.9,
+    -0.2
+   ],
+   "elbowR": [
+    0.3,
+    -0.9,
+    -0.2
+   ],
+   "openL": 1,
+   "openR": 1
+  },
+  "throw-hurl": {
+   "from": "stance",
+   "hips": [
+    0.14,
+    0.88
+   ],
+   "lean": 38,
+   "handL": [
+    0.78,
+    0.18,
+    1.18
+   ],
+   "handR": [
+    0.76,
+    -0.16,
+    1.1
+   ],
+   "openL": 1,
+   "openR": 1
+  },
+  "fire-load": {
+   "from": "stance",
+   "hips": [
+    -0.08,
+    0.86
+   ],
+   "lean": 8,
+   "twist": -22,
+   "handL": [
+    0.02,
+    -0.12,
+    1.0
+   ],
+   "handR": [
+    -0.06,
+    -0.28,
+    0.96
+   ],
+   "openL": 1,
+   "openR": 1,
+   "elbowR": [
+    -1,
+    -0.5,
+    0.1
+   ],
+   "footL": [
+    0.3,
+    0.16,
+    0.156,
+    0
+   ]
+  },
+  "fire": {
+   "from": "stance",
+   "hips": [
+    0.12,
+    0.87
+   ],
+   "lean": 16,
+   "handL": [
+    0.78,
+    0.05,
+    1.28
+   ],
+   "handR": [
+    0.76,
+    -0.07,
+    1.18
+   ],
+   "openL": 1,
+   "openR": 1,
+   "elbowL": [
+    0,
+    0.8,
+    -0.5
+   ],
+   "elbowR": [
+    0,
+    -0.8,
+    -0.5
+   ],
+   "footL": [
+    0.36,
+    0.16,
+    0.156,
+    0
+   ],
+   "footR": [
+    -0.34,
+    -0.17,
+    0.21,
+    24
+   ]
+  },
+  "counter-ready": {
+   "from": "stance",
+   "hips": [
+    -0.06,
+    0.87
+   ],
+   "lean": 0,
+   "twist": -18,
+   "handL": [
+    0.52,
+    0.02,
+    1.42
+   ],
+   "openL": 1,
+   "handR": [
+    -0.12,
+    -0.28,
+    1.02
+   ],
+   "elbowR": [
+    -1,
+    -0.4,
+    0
+   ],
+   "elbowL": [
+    0,
+    0.6,
+    -1
+   ]
+  },
+  "palm": {
+   "from": "stance",
+   "hips": [
+    0.2,
+    0.86
+   ],
+   "lean": 14,
+   "hipsYaw": 24,
+   "twist": 36,
+   "handR": [
+    0.98,
+    -0.02,
+    1.3
+   ],
+   "openR": 1,
+   "elbowR": [
+    0,
+    -0.7,
+    -0.6
+   ],
+   "handL": [
+    0.1,
+    0.26,
+    1.1
+   ],
+   "footL": [
+    0.42,
+    0.16,
+    0.156,
+    0
+   ],
+   "footR": [
+    -0.28,
+    -0.14,
+    0.23,
+    38
+   ]
+  },
+  "charge": {
+   "from": "stance",
+   "hips": [
+    0,
+    0.84
+   ],
+   "lean": -10,
+   "headPitch": -12,
+   "handL": [
+    0.1,
+    0.36,
+    1.0
+   ],
+   "handR": [
+    -0.06,
+    -0.38,
+    0.98
+   ],
+   "elbowL": [
+    -0.6,
+    0.8,
+    0
+   ],
+   "elbowR": [
+    -0.8,
+    -0.7,
+    0
+   ],
+   "footL": [
+    0.28,
+    0.18,
+    0.156,
+    0
+   ],
+   "footR": [
+    -0.24,
+    -0.2,
+    0.2,
+    18
+   ]
+  },
+  "charge-high": {
+   "from": "charge",
+   "hips": [
+    0,
+    0.88
+   ],
+   "lean": -16,
+   "headPitch": -20
+  },
+  "dash": {
+   "from": "stance",
+   "hips": [
+    0.12,
+    0.82
+   ],
+   "lean": 44,
+   "headPitch": -6,
+   "handL": [
+    0.5,
+    0.16,
+    1.2
+   ],
+   "handR": [
+    -0.1,
+    -0.34,
+    1.0
+   ],
+   "footL": [
+    0.42,
+    0.14,
+    0.3,
+    -8
+   ],
+   "footR": [
+    -0.54,
+    -0.16,
+    0.32,
+    58
+   ],
+   "ankleL": [
+    0,
+    90
+   ]
+  },
+  "rising": {
+   "from": "air",
+   "hips": [
+    0,
+    1.04
+   ],
+   "lean": -6,
+   "headPitch": -22,
+   "hipsYaw": 20,
+   "twist": 24,
+   "handR": [
+    0.26,
+    -0.08,
+    2.08
+   ],
+   "elbowR": [
+    0.6,
+    -0.6,
+    -0.4
+   ],
+   "handL": [
+    0.12,
+    0.26,
+    1.06
+   ],
+   "footL": [
+    0.26,
+    0.12,
+    0.62,
+    40
+   ],
+   "footR": [
+    -0.1,
+    -0.14,
+    0.17,
+    60
+   ]
+  },
+  "kick-mid-up": {
+   "from": "stance",
+   "hips": [
+    -0.04,
+    0.99
+   ],
+   "lean": -8,
+   "footL": [
+    0.34,
+    0.1,
+    0.86,
+    10
+   ],
+   "handL": [
+    0.24,
+    0.18,
+    1.34
+   ],
+   "ankleL": [
+    1,
+    70
+   ],
+   "footR": [
+    -0.08,
+    -0.14,
+    0.156,
+    0
+   ]
+  },
+  "kick-mid": {
+   "from": "stance",
+   "hips": [
+    -0.04,
+    0.99
+   ],
+   "lean": -20,
+   "hipsPitch": -14,
+   "footL": [
+    0.88,
+    0.04,
+    1.02,
+    0
+   ],
+   "handL": [
+    0.14,
+    0.28,
+    1.28
+   ],
+   "handR": [
+    0.0,
+    -0.3,
+    1.24
+   ],
+   "ankleL": [
+    1,
+    100
+   ],
+   "footR": [
+    -0.08,
+    -0.14,
+    0.156,
+    0
+   ]
+  },
+  "low-cross-back": {
+   "from": "crouch",
+   "hips": [
+    -0.14,
+    0.51
+   ],
+   "twist": -22,
+   "handR": [
+    -0.06,
+    -0.26,
+    0.92
+   ]
+  },
+  "low-cross": {
+   "from": "crouch",
+   "hips": [
+    0.0,
+    0.52
+   ],
+   "lean": 28,
+   "hipsYaw": 22,
+   "twist": 36,
+   "handR": [
+    0.86,
+    -0.02,
+    0.98
+   ],
+   "elbowR": [
+    0,
+    -0.7,
+    -0.6
+   ],
+   "handL": [
+    0.2,
+    0.22,
+    0.96
+   ]
+  },
+  "low-kick-long-up": {
+   "from": "crouch",
+   "hips": [
+    -0.16,
+    0.46
+   ],
+   "lean": 0,
+   "footL": [
+    0.36,
+    0.1,
+    0.26,
+    0
+   ],
+   "ankleL": [
+    1,
+    85
+   ],
+   "handR": [
+    0.04,
+    -0.24,
+    0.86
+   ],
+   "handL": [
+    0.24,
+    0.16,
+    0.86
+   ],
+   "footR": [
+    -0.04,
+    -0.14,
+    0.18,
+    10
+   ]
+  },
+  "low-kick-long": {
+   "from": "crouch",
+   "hips": [
+    -0.16,
+    0.44
+   ],
+   "lean": -14,
+   "footL": [
+    0.84,
+    0.06,
+    0.12,
+    0
+   ],
+   "ankleL": [
+    1,
+    92
+   ],
+   "handR": [
+    0.04,
+    -0.24,
+    0.86
+   ],
+   "handL": [
+    0.3,
+    0.16,
+    0.9
+   ],
+   "footR": [
+    -0.04,
+    -0.14,
+    0.18,
+    10
+   ]
+  },
+  "air-hammer-back": {
+   "from": "air-tuck",
+   "lean": -8,
+   "handL": [
+    -0.02,
+    0.08,
+    1.98
+   ],
+   "handR": [
+    -0.04,
+    -0.08,
+    1.96
+   ],
+   "elbowL": [
+    0.5,
+    0.9,
+    0.2
+   ],
+   "elbowR": [
+    0.5,
+    -0.9,
+    0.2
+   ],
+   "headPitch": -4
+  },
+  "air-hammer": {
+   "from": "air-tuck",
+   "lean": 42,
+   "handL": [
+    0.72,
+    0.05,
+    1.0
+   ],
+   "handR": [
+    0.7,
+    -0.07,
+    0.98
+   ],
+   "elbowL": [
+    0,
+    0.9,
+    0.2
+   ],
+   "elbowR": [
+    0,
+    -0.9,
+    0.2
+   ],
+   "headPitch": -8
+  },
+  "air-round-up": {
+   "from": "air",
+   "lean": -2,
+   "hipsYaw": 24,
+   "footR": [
+    0.2,
+    -0.2,
+    0.76,
+    40
+   ],
+   "kneeR": [
+    1,
+    -0.4,
+    0.5
+   ],
+   "ankleR": [
+    1,
+    60
+   ]
+  },
+  "air-round": {
+   "from": "air",
+   "lean": -20,
+   "hipsPitch": -12,
+   "hipsYaw": 50,
+   "twist": -18,
+   "footR": [
+    0.9,
+    -0.02,
+    1.06,
+    0
+   ],
+   "kneeR": [
+    0.4,
+    -1,
+    0.6
+   ],
+   "footL": [
+    0.02,
+    0.08,
+    0.56,
+    50
+   ],
+   "handL": [
+    0.08,
+    0.38,
+    1.32
+   ],
+   "handR": [
+    -0.08,
+    -0.4,
+    1.12
+   ],
+   "ankleR": [
+    1,
+    70
+   ]
+  },
+  "strong-back": {
+   "from": "stance",
+   "hips": [
+    -0.06,
+    0.86
+   ],
+   "lean": 4,
+   "hipsYaw": 10,
+   "twist": 18,
+   "handL": [
+    0.06,
+    0.08,
+    1.2
+   ],
+   "elbowL": [
+    -0.8,
+    0.6,
+    0.1
+   ],
+   "handR": [
+    0.42,
+    -0.12,
+    1.42
+   ],
+   "footL": [
+    0.32,
+    0.16,
+    0.156,
+    0
+   ],
+   "footR": [
+    -0.34,
+    -0.17,
+    0.21,
+    24
+   ]
+  },
+  "strong": {
+   "from": "stance",
+   "hips": [
+    0.04,
+    0.78
+   ],
+   "lean": 2,
+   "hipsYaw": -46,
+   "twist": -26,
+   "handL": [
+    0.96,
+    0.02,
+    1.2
+   ],
+   "elbowL": [
+    0,
+    0.6,
+    -0.8
+   ],
+   "handR": [
+    -0.08,
+    -0.24,
+    1.0
+   ],
+   "elbowR": [
+    -1,
+    -0.4,
+    0
+   ],
+   "footL": [
+    0.46,
+    0.16,
+    0.156,
+    0
+   ],
+   "footR": [
+    -0.4,
+    -0.2,
+    0.156,
+    0
+   ],
+   "footYawR": -75,
+   "kneeR": [
+    0.4,
+    -1,
+    0
+   ]
+  }
+ },
+ "moves": {
+  "KK stance": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    30,
+    "stance-low"
+   ],
+   [
+    60,
+    "stance"
+   ]
+  ],
+  "KK turn": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    4,
+    "turned"
+   ],
+   [
+    8,
+    "stance"
+   ]
+  ],
+  "KK crouch down": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    3,
+    "crouch-half"
+   ],
+   [
+    6,
+    "crouch"
+   ]
+  ],
+  "KK walk": {
+   "clip": "Walk_Loop_Rig",
+   "arms": "stance"
+  },
+  "KK jump": [
+   [
+    0,
+    "air-up"
+   ],
+   [
+    10,
+    "air"
+   ],
+   [
+    20,
+    "air-tuck"
+   ],
+   [
+    32,
+    "air"
+   ],
+   [
+    42,
+    "air-up"
+   ]
+  ],
+  "KK guard": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    4,
+    "guard"
+   ],
+   [
+    8,
+    "guard-hit"
+   ],
+   [
+    14,
+    "guard"
+   ]
+  ],
+  "KK guard low": [
+   [
+    0,
+    "crouch"
+   ],
+   [
+    4,
+    "guard-low"
+   ],
+   [
+    8,
+    "guard-low-hit"
+   ],
+   [
+    14,
+    "guard-low"
+   ]
+  ],
+  "KK guard air": [
+   [
+    0,
+    "air"
+   ],
+   [
+    4,
+    "guard-air"
+   ]
+  ],
+  "KK jab": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    3,
+    "jab"
+   ],
+   [
+    6,
+    "jab"
+   ],
+   [
+    12,
+    "stance"
+   ]
+  ],
+  "KK cross": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    4,
+    "cross-back"
+   ],
+   [
+    7,
+    "cross"
+   ],
+   [
+    12,
+    "cross"
+   ],
+   [
+    22,
+    "stance"
+   ]
+  ],
+  "KK low kick": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    3,
+    "kick-low-up"
+   ],
+   [
+    5,
+    "kick-low"
+   ],
+   [
+    9,
+    "kick-low"
+   ],
+   [
+    12,
+    "kick-low-up"
+   ],
+   [
+    16,
+    "stance"
+   ]
+  ],
+  "KK high kick": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    5,
+    "kick-high-up"
+   ],
+   [
+    8,
+    "kick-high"
+   ],
+   [
+    13,
+    "kick-high"
+   ],
+   [
+    18,
+    "kick-high-up"
+   ],
+   [
+    26,
+    "stance"
+   ]
+  ],
+  "KK crouch jab": [
+   [
+    0,
+    "crouch"
+   ],
+   [
+    3,
+    "low-jab"
+   ],
+   [
+    6,
+    "low-jab"
+   ],
+   [
+    11,
+    "crouch"
+   ]
+  ],
+  "KK uppercut": [
+   [
+    0,
+    "crouch"
+   ],
+   [
+    4,
+    "upper-low"
+   ],
+   [
+    8,
+    "upper"
+   ],
+   [
+    15,
+    "upper"
+   ],
+   [
+    21,
+    "crouch-half"
+   ],
+   [
+    25,
+    "crouch"
+   ]
+  ],
+  "KK crouch kick": [
+   [
+    0,
+    "crouch"
+   ],
+   [
+    4,
+    "low-kick"
+   ],
+   [
+    8,
+    "low-kick"
+   ],
+   [
+    13,
+    "crouch"
+   ]
+  ],
+  "KK sweep": [
+   [
+    0,
+    "crouch"
+   ],
+   [
+    3,
+    "sweep-back"
+   ],
+   [
+    5,
+    "sweep-out"
+   ],
+   [
+    7,
+    "sweep-mid"
+   ],
+   [
+    9,
+    "sweep"
+   ],
+   [
+    14,
+    "sweep"
+   ],
+   [
+    18,
+    "sweep-mid"
+   ],
+   [
+    21,
+    "sweep-out"
+   ],
+   [
+    24,
+    "crouch"
+   ]
+  ],
+  "KK air punch": [
+   [
+    0,
+    "air"
+   ],
+   [
+    4,
+    "air-punch"
+   ],
+   [
+    10,
+    "air-punch"
+   ],
+   [
+    16,
+    "air"
+   ]
+  ],
+  "KK air cross": [
+   [
+    0,
+    "air"
+   ],
+   [
+    5,
+    "air-cross"
+   ],
+   [
+    13,
+    "air-cross"
+   ],
+   [
+    20,
+    "air"
+   ]
+  ],
+  "KK air knee": [
+   [
+    0,
+    "air"
+   ],
+   [
+    4,
+    "air-knee"
+   ],
+   [
+    14,
+    "air-knee"
+   ],
+   [
+    20,
+    "air"
+   ]
+  ],
+  "KK air kick": [
+   [
+    0,
+    "air"
+   ],
+   [
+    5,
+    "air-kick"
+   ],
+   [
+    14,
+    "air-kick"
+   ],
+   [
+    21,
+    "air"
+   ]
+  ],
+  "KK hit high": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    2,
+    "hit-high"
+   ],
+   [
+    4,
+    "hit-high-hard"
+   ],
+   [
+    10,
+    "hit-high"
+   ],
+   [
+    16,
+    "stance"
+   ]
+  ],
+  "KK hit low": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    2,
+    "hit-low"
+   ],
+   [
+    4,
+    "hit-low-hard"
+   ],
+   [
+    10,
+    "hit-low"
+   ],
+   [
+    16,
+    "stance"
+   ]
+  ],
+  "KK hit crouch": [
+   [
+    0,
+    "crouch"
+   ],
+   [
+    2,
+    "hit-crouch"
+   ],
+   [
+    4,
+    "hit-crouch-hard"
+   ],
+   [
+    10,
+    "hit-crouch"
+   ],
+   [
+    16,
+    "crouch"
+   ]
+  ],
+  "KK fall": [
+   [
+    0,
+    "hit-high-hard"
+   ],
+   [
+    6,
+    "fly"
+   ],
+   [
+    16,
+    "fly-flat"
+   ],
+   [
+    28,
+    "fly-down"
+   ]
+  ],
+  "KK trip": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    5,
+    "trip"
+   ]
+  ],
+  "KK down": [
+   [
+    0,
+    "lying-bounce"
+   ],
+   [
+    5,
+    "lying"
+   ]
+  ],
+  "KK rise": [
+   [
+    0,
+    "lying"
+   ],
+   [
+    7,
+    "rise-sit"
+   ],
+   [
+    13,
+    "rise-squat"
+   ],
+   [
+    18,
+    "rise-half"
+   ],
+   [
+    22,
+    "rise-up"
+   ],
+   [
+    25,
+    "stance"
+   ]
+  ],
+  "KK dizzy": [
+   [
+    0,
+    "dizzy-a"
+   ],
+   [
+    20,
+    "dizzy-b"
+   ],
+   [
+    40,
+    "dizzy-a"
+   ]
+  ],
+  "KK win": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    12,
+    "win"
+   ],
+   [
+    40,
+    "win"
+   ]
+  ],
+  "KK intro": [
+   [
+    0,
+    "salute"
+   ],
+   [
+    16,
+    "bow"
+   ],
+   [
+    34,
+    "bow"
+   ],
+   [
+    48,
+    "salute"
+   ],
+   [
+    58,
+    "stance"
+   ]
+  ],
+  "KK taunt": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    8,
+    "come-on"
+   ],
+   [
+    14,
+    "come-on-pull"
+   ],
+   [
+    20,
+    "come-on"
+   ],
+   [
+    26,
+    "come-on-pull"
+   ],
+   [
+    34,
+    "stance"
+   ]
+  ],
+  "KK throw": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    4,
+    "throw-grab"
+   ],
+   [
+    10,
+    "throw-grab"
+   ],
+   [
+    14,
+    "throw-load"
+   ],
+   [
+    20,
+    "throw-lift"
+   ],
+   [
+    28,
+    "throw-lift"
+   ],
+   [
+    32,
+    "throw-hurl"
+   ],
+   [
+    40,
+    "throw-hurl"
+   ],
+   [
+    48,
+    "stance"
+   ]
+  ],
+  "KK fire": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    5,
+    "fire-load"
+   ],
+   [
+    11,
+    "fire-load"
+   ],
+   [
+    14,
+    "fire"
+   ],
+   [
+    28,
+    "fire"
+   ],
+   [
+    38,
+    "stance"
+   ]
+  ],
+  "KK counter": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    3,
+    "counter-ready"
+   ],
+   [
+    27,
+    "counter-ready"
+   ],
+   [
+    35,
+    "stance"
+   ]
+  ],
+  "KK palm": [
+   [
+    0,
+    "counter-ready"
+   ],
+   [
+    4,
+    "palm"
+   ],
+   [
+    14,
+    "palm"
+   ],
+   [
+    26,
+    "stance"
+   ]
+  ],
+  "KK charge": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    6,
+    "charge"
+   ],
+   [
+    12,
+    "charge-high"
+   ],
+   [
+    18,
+    "charge"
+   ]
+  ],
+  "KK dash": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    4,
+    "dash"
+   ],
+   [
+    10,
+    "dash"
+   ]
+  ],
+  "KK rising": [
+   [
+    0,
+    "crouch-half"
+   ],
+   [
+    4,
+    "upper-low"
+   ],
+   [
+    8,
+    "rising"
+   ],
+   [
+    20,
+    "rising"
+   ],
+   [
+    30,
+    "air"
+   ]
+  ],
+  "KK strong punch": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    5,
+    "strong-back"
+   ],
+   [
+    9,
+    "strong-back"
+   ],
+   [
+    12,
+    "strong"
+   ],
+   [
+    18,
+    "strong"
+   ],
+   [
+    26,
+    "stance-low"
+   ],
+   [
+    32,
+    "stance"
+   ]
+  ],
+  "KK middle kick": [
+   [
+    0,
+    "stance"
+   ],
+   [
+    4,
+    "kick-mid-up"
+   ],
+   [
+    7,
+    "kick-mid"
+   ],
+   [
+    12,
+    "kick-mid"
+   ],
+   [
+    16,
+    "kick-mid-up"
+   ],
+   [
+    22,
+    "stance"
+   ]
+  ],
+  "KK crouch cross": [
+   [
+    0,
+    "crouch"
+   ],
+   [
+    3,
+    "low-cross-back"
+   ],
+   [
+    6,
+    "low-cross"
+   ],
+   [
+    11,
+    "low-cross"
+   ],
+   [
+    18,
+    "crouch"
+   ]
+  ],
+  "KK crouch long kick": [
+   [
+    0,
+    "crouch"
+   ],
+   [
+    4,
+    "low-kick-long-up"
+   ],
+   [
+    7,
+    "low-kick-long"
+   ],
+   [
+    12,
+    "low-kick-long"
+   ],
+   [
+    16,
+    "low-kick-long-up"
+   ],
+   [
+    21,
+    "crouch"
+   ]
+  ],
+  "KK air hammer": [
+   [
+    0,
+    "air"
+   ],
+   [
+    6,
+    "air-hammer-back"
+   ],
+   [
+    9,
+    "air-hammer-back"
+   ],
+   [
+    12,
+    "air-hammer"
+   ],
+   [
+    18,
+    "air-hammer"
+   ],
+   [
+    26,
+    "air"
+   ]
+  ],
+  "KK air round kick": [
+   [
+    0,
+    "air"
+   ],
+   [
+    4,
+    "air-round-up"
+   ],
+   [
+    7,
+    "air-round"
+   ],
+   [
+    14,
+    "air-round"
+   ],
+   [
+    21,
+    "air"
+   ]
+  ]
+ }
+}

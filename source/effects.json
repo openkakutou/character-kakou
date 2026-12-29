@@ -1,0 +1,19 @@
+[
+  {"n": 1005, "blue": 1055, "from": "tktk02/tktk02/Fire4", "span": 9, "size": 236, "first": 2, "last": 20, "step": 3},
+  {"n": 1006, "from": "tktk01/tktk01/Blow9", "span": 20, "size": 560, "first": 2, "last": 26, "step": 2},
+  {"n": 1100, "blue": 1150, "loop": true, "body": "ball", "hit": {"all": [-0.2, -0.19, 0.04, 0.19]}, "from": "tktk01/tktk01/Fire2", "span": 7, "size": 300, "first": 20, "last": 29, "step": 3},
+  {"n": 1110, "blue": 1160, "from": "tktk01/tktk01/Sword2", "span": 12.7, "size": 600, "first": 8, "last": 41, "step": 3},
+  {"n": 1120, "blue": 1170, "loop": true, "body": "none", "hit": {"all": [-0.2, -0.06, 0.2, 0.06]}, "from": "tktk01/tktk01/Fire8", "span": 18, "size": 420, "first": 20, "last": 24, "step": 2},
+  {"n": 1300, "from": "tktk01/tktk01/hozyo1", "span": 12.7, "size": 583, "first": 2, "last": 62, "step": 3},
+  {"n": 1301, "from": "tktk01/tktk01/Sword7", "span": 30, "size": 900, "first": 8, "last": 22, "step": 2},
+  {"n": 1310, "blue": 1360, "loop": true, "from": "NextSoft01/NextSoft01/PowerUp", "span": 7, "size": 458, "first": 40, "last": 84, "step": 4},
+  {"n": 1311, "blue": 1361, "from": "tktk02/tktk02/Blow2", "span": 22, "size": 712, "first": 24, "last": 90, "step": 3},
+  {"n": 1320, "from": "tktk01/tktk01/Sword22", "span": 27, "size": 840, "first": 15, "last": 36, "step": 3},
+  {"n": 1330, "blue": 1380, "from": "tktk02/tktk02/Spear3", "span": 25, "size": 800, "first": 6, "last": 69, "step": 3},
+  {"n": 1340, "loop": true, "from": "00_Version16/Barrior01", "span": 14, "size": 800, "first": 40, "last": 80, "step": 5},
+  {"n": 7000, "from": "tktk01/tktk01/Blow6", "span": 12.7, "size": 236, "first": 4, "last": 32, "step": 2},
+  {"n": 7001, "from": "tktk02/tktk02/Gun6", "span": 7.6, "size": 348, "first": 4, "last": 30, "step": 2},
+  {"n": 7002, "from": "02_Tktk03/ToonHit", "span": 18, "size": 650, "first": 16, "last": 60, "step": 2},
+  {"n": 7022, "from": "tktk01/tktk01/Sword18", "span": 12.7, "size": 597, "first": 8, "last": 77, "step": 3},
+  {"n": 7051, "from": "tktk01/tktk01/hozyo3", "span": 12.7, "size": 375, "first": 12, "last": 36, "step": 2}
+]
