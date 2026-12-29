@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-29
+### Added
+- A licence, CC BY 4.0: anyone may play, share and change Kakou by crediting it.
+
 ## [0.6.0] - 2026-12-29
 ### Added
 - A drone, called with down, down-back, back + a punch: it flies behind Kakou and shoots one to three times. A blow brings it down.

@@ -76,7 +76,7 @@ goes on with nothing.
 | `source/drone.json` | the pictures of the drone: how it leans and moves in each |
 | `source/numbers.json` | the number of each picture on the review sheets, which never changes |
 | `doc/` | the numbered sheets and the animated pictures, made again with every version |
-| `kakou/kakou.sff`, `.air`, `.snd`, `kakou-3d.air`, `kakou.glb` | made from `source/` by [`character-maker`](https://github.com/openkakutou/character-maker), never by hand (last made with v0.6.0) |
+| `kakou/kakou.sff`, `.air`, `.snd`, `kakou-3d.air`, `kakou.glb` | made from `source/` by `character-maker`, a tool of the project that is not public yet, never by hand (last made with v0.6.0) |
 
 The `.sff`, the `.air` and the `.snd` are kept here so that every version can be played: the detailed 3D model
 the pictures are drawn from and the model of the drone are not in the repository, `kakou.glb` is the light one of the 3D
@@ -84,15 +84,22 @@ version.
 
 ## Versions
 
-A version is a tag and a section of `CHANGELOG.md`: patch for a picture or a rule corrected, minor for a new move, major
+The first public version is 0.6.0. A version is a tag and a section of `CHANGELOG.md`: patch for a picture or a rule corrected, minor for a new move, major
 when matches recorded with the character no longer play the same on purpose.
 
 ## Licence
 
-The 3D models of Kakou and of the drone were made by the project's owner with a paid Meshy account, whose terms (section 3.2) give the output to its
-owner. Its movements start from CC0 clips (Quaternius).
+Kakou is given under [Creative Commons Attribution 4.0](LICENSE) (CC BY 4.0): play it, share it, change it, even in
+something sold, as long as you credit it, for example "Kakou, by OpenKakutou (https://github.com/openkakutou/character-kakou)",
+and say what you changed.
 
-Not settled yet, the repository is private until then.
+The 3D models of Kakou and of the drone were made by the project's owner with a paid Meshy account, whose terms
+(section 3.2) give the output to its owner.
 
-The effects are made with [Effekseer](https://effekseer.github.io/) and given away under CC0 by their authors: tktk,
-NEXT-SOFT+ and the Effekseer project. Thank you to them. `source/effects.json` names the effect behind each number.
+Two things in it come from others, who gave them away under CC0:
+
+- the movements start from clips by Quaternius;
+- the effects are made with [Effekseer](https://effekseer.github.io/), from packs by tktk, NEXT-SOFT+ and the Effekseer
+  project. `source/effects.json` names the effect behind each number.
+
+Thank you to them.
