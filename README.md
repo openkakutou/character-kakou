@@ -1,6 +1,6 @@
 # Kakou
 
-An original fighter for MUGEN, Ikemen GO and [OpenKakutou](https://github.com/openkakutou): a training robot in orange and
+An original fighter for Ikemen GO and [OpenKakutou](https://github.com/openkakutou): a training robot in orange and
 white, and a second colour in blue and white.
 
 `kakou/` is the character: copy that folder into `chars/`. Checked in Ikemen GO v1.0.0.
