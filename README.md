@@ -48,6 +48,7 @@ and strong. Facing right:
 | Drone | down, down-back, back + a punch: a drone comes and shoots once, twice or three times, the stronger the punch the more, and the shots left are written on the screen; a blow brings it down |
 | Shield | down, down-forward, forward + a kick: a dome takes one blow, then bursts and throws the enemy back; a throw goes through it |
 | Diving kick | down, down-forward, forward + a kick in the air: the stronger, the faster; Kakou bounces off the enemy |
+| Taunts | start; down + start: the lights of the screen go out one after the other, Kakou's life bar, its power bar, the clock, then all the bars |
 | Super | twice down, down-forward, forward + a punch, with a full level of power |
 
 The normal moves, with the tick the blow lands on (60 a second) and the damage:

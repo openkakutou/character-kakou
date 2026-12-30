@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-30
+### Added
+- A second taunt, down and start: the lights of the screen go out one after the other, Kakou's life bar, its power bar, the clock, then all the bars. In the games that let a character hide them.
+
 ## [0.9.0] - 2026-12-29
 ### Added
 - Texts on the screen, for the games that write them: the shots left to the drone, counted down, the last in red, and a question written letter by letter during the taunt.
